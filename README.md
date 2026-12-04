@@ -143,5 +143,5 @@ A responsive Expense Splitter web application built with React, Vite, and Tailwi
 
 1. Clone the repository and open the project folder:
    ```bash
-   git clone <your-private-repo-url>
+   https://github.com/Sharoz990/webtech-assignment06
    cd webtech-assignment06
